@@ -1,6 +1,6 @@
 1. Users can start, pause, reset the game
 
-2. Words comes doen on a specific speed and goes faster every after a minute
+2. Words comes down on a specific speed and goes faster every after a minute
 
 3. Users can pop up words coming down from top of the page by typing them before it reaches the bottom
 
